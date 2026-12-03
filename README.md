@@ -28,7 +28,7 @@ Building server-side applications, relational databases, and enterprise network 
 
 ### 📊 GitHub Stats
 
-![João's GitHub Stats](https://github-readme-stats.vercel.app/api?username=if-joao-araujo&show_icons=true&theme=tokyonight&hide_border=true)
+![João's GitHub Stats](https://github-readme-stats.vercel.app/api?username=joaopedroaraujo-01&show_icons=true&theme=tokyonight&hide_border=true)
 
 ---
 
